@@ -18,6 +18,20 @@ Weekly meme pipeline:
 - Researches Jewish/Israeli news, generates 5 meme concepts with ready-to-paste Gemini image generation prompts
 - Editor generates the meme image, provides it back, and the system embeds it into the next issue
 
+## Prompt Engineering Highlights
+
+- **Two-step editorial pipeline:** Claude first acts as an editor, ranking 20 research 
+  findings down to the 3 most newsworthy stories. Only those 3 are passed to the 
+  synthesis step — preventing context dilution and producing tighter output.
+- **400-line voice-engineered system prompt:** Defines a specific publication style 
+  (deadpan tone, natural Yiddish/Hebrew integration, no performative humour, no 
+  exclamation points). Took multiple iterations to get consistently right.
+- **Structured output enforcement:** JSON schema validation, markdown fence stripping, 
+  and graceful fallbacks at every Claude call site — because production pipelines 
+  need to handle failure, not just success.
+- **SVG prompt constraints:** Infographic generation prompts include hard rendering 
+  constraints (no style blocks, inline styles only) driven by email client compatibility.
+
 ## Tech Stack
 
 | Layer | Technology |
