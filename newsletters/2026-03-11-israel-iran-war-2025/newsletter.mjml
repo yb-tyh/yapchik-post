@@ -1,0 +1,280 @@
+<mjml>
+  <mj-head>
+    <mj-title>The Yapchik Post — When Rockets Fly, We're Just Trying to Cook</mj-title>
+    <mj-preview>Why is it naptime with rockets overhead? We explore.</mj-preview>
+    <mj-attributes>
+      <mj-all font-family="Georgia, 'Times New Roman', serif" />
+      <mj-text font-size="16px" line-height="1.75" color="#2d2d2d" />
+      <mj-section padding="0" />
+    </mj-attributes>
+  </mj-head>
+
+  <mj-body background-color="#f0ece4">
+
+    <!-- View in Browser -->
+    <mj-section background-color="#f0ece4" padding="10px 0 0 0">
+      <mj-column>
+        <mj-text align="center" font-size="12px" color="#999999" font-family="Arial, sans-serif">
+          Having trouble viewing this? <a href="https://yourdomain.com/newsletters/israel-iran-war-2025" style="color: #8b1a1a;">View in browser</a>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- Masthead -->
+    <mj-section background-color="#1c1c1c" padding="36px 28px 28px 28px">
+      <mj-column>
+        <mj-text align="center" font-size="11px" color="#c9a84c" font-weight="bold" letter-spacing="4px" font-family="Arial, sans-serif" padding-bottom="10px">
+          THE
+        </mj-text>
+        <mj-text align="center" font-size="42px" font-weight="bold" color="#f5f0e8" line-height="1.1" font-family="Georgia, serif" padding-bottom="6px">
+          Yapchik Post
+        </mj-text>
+        <mj-text align="center" font-size="13px" color="#c9a84c" font-family="Arial, sans-serif" padding-bottom="16px" letter-spacing="1px">
+          ✦ &nbsp; When Rockets Fly, We're Just Trying to Cook &nbsp; ✦
+        </mj-text>
+        <mj-text align="center" font-size="12px" color="#888888" font-family="Arial, sans-serif">
+          March 11, 2026 &nbsp;·&nbsp; 5 min read
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- Stam Some Headlines -->
+    <mj-section background-color="#2d1a1a" padding="24px 28px">
+      <mj-column>
+        <mj-text font-size="10px" font-weight="bold" color="#c9a84c" letter-spacing="3px" font-family="Arial, sans-serif" padding-bottom="14px">
+          STAM SOME HEADLINES
+        </mj-text>
+        <mj-text font-size="14px" color="#e8e0d4" line-height="1.8" font-family="Georgia, serif" padding-bottom="8px">
+          ▸ &nbsp; In a shocking twist, both Israel and Iran learned that airstrikes are cheaper than therapy during their recent 12-day vacation from reality.
+        </mj-text>
+        <mj-text font-size="14px" color="#e8e0d4" line-height="1.8" font-family="Georgia, serif" padding-bottom="8px">
+          ▸ &nbsp; Iran retaliated to Israeli airstrikes by launching more missiles than a toddler in a tantrum – resulting in hundreds of casualties on both sides.
+        </mj-text>
+        <mj-text font-size="14px" color="#e8e0d4" line-height="1.8" font-family="Georgia, serif">
+          ▸ &nbsp; U.S. announces a ceasefire as President Trump was 'really looking forward' to a nice summer BBQ instead of international diplomacy.
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- Intro -->
+    <mj-section background-color="#fdfaf5" padding="28px 28px 20px 28px">
+      <mj-column>
+        <mj-text font-size="17px" line-height="1.85" color="#1c1c1c" font-family="Georgia, serif">
+          Oy gevalt, who knew preparing for a bomb shelter drill would clash so spectacularly with the doings of a five-year-old? As if managing children's meltdowns wasn't enough, the neighbors decided to up the ante with a little war drama. Just your typical Tuesday in Israel – bombs, boredom, and a side of kugel.
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- Divider -->
+    <mj-section background-color="#fdfaf5" padding="4px 28px 0 28px">
+      <mj-column>
+        <mj-divider border-color="#c9a84c" border-width="1px" />
+      </mj-column>
+    </mj-section>
+
+    <!-- Infographic 1 -->
+    <mj-section background-color="#fdfaf5" padding="24px 28px">
+      <mj-column>
+        <mj-text align="center">
+          <svg width="600" height="300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="300" fill="#1a1a2e"/>
+  <text x="50%" y="40%" fill="#e94560" font-size="48" font-weight="bold" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">2025</text>
+  <text x="50%" y="50%" fill="#f0f4ff" font-size="24" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">Israel Iran War</text>
+  <text x="50%" y="60%" fill="#888888" font-size="18" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">(Joseph Strauss)</text>
+  <text x="50%" y="85%" fill="#f0f4ff" font-size="20" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">Shop the Forward Store</text>
+  <text x="50%" y="92%" fill="#888888" font-size="16" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">100% of profits support our journalism</text>
+  <line x1="50%" y1="75%" x2="50%" y2="88%" stroke="#e94560" stroke-width="2" />
+  <path d="M290 150 Q300 140 310 150 T330 150" fill="#1a1a2e" stroke="#e94560" stroke-width="3"/>
+</svg>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- Story Section 1 -->
+    <mj-section background-color="#fdfaf5" padding="4px 28px 28px 28px">
+      <mj-column>
+        <mj-text font-size="22px" font-weight="bold" color="#1c1c1c" line-height="1.3" font-family="Georgia, serif" padding-bottom="12px">
+          Airstrikes and Desserts: Quite the Combo
+        </mj-text>
+        <mj-text font-size="16px" line-height="1.8" color="#2d2d2d" font-family="Georgia, serif">
+          On June 13, 2025, the skies lit up as Israel launched an all-out attack on Iranian nuclear facilities. While we were all wondering if we should be making war kugels or just finding a miklat with Wi-Fi, Israel hit targets in 27 provinces. Meanwhile, back home, the kids were still in their pajamas, dreaming of flying ‘Who could make the best avoda zara?' as their parents dodged sirens. Just another weekday, right?
+        </mj-text>
+        <mj-text font-size="14px" color="#8b1a1a" font-weight="bold" font-family="Arial, sans-serif" padding-top="12px" padding-bottom="4px">
+          Over 150 distinct locations hit in just 12 days.
+        </mj-text>
+        <mj-text font-size="12px" color="#999999" font-style="italic" font-family="Arial, sans-serif">
+          Source: ACLED Data
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- Section Break -->
+    <mj-section background-color="#f0ece4" padding="4px 28px">
+      <mj-column>
+        <mj-divider border-color="#c9a84c" border-width="1px" />
+      </mj-column>
+    </mj-section>
+
+    <!-- Story Section 2 -->
+    <mj-section background-color="#fdfaf5" padding="28px 28px">
+      <mj-column>
+        <mj-text font-size="22px" font-weight="bold" color="#1c1c1c" line-height="1.3" font-family="Georgia, serif" padding-bottom="12px">
+          Iran's Idea of Revenge: Not So Cute
+        </mj-text>
+        <mj-text font-size="16px" line-height="1.8" color="#2d2d2d" font-family="Georgia, serif">
+          In retaliation, Iran sent missiles flying toward Israel, claiming they had 'missed' their targets. Isn’t that just classic? After all, nothing says love like overpriced weaponry. Twenty-five Israelis went to the Olam HaEmes – may they rest in peace. All I can think is how many tikunim we could fix with that kind of funding. Bring a bomb shelter and a slice of challah, this show is turning into quite the performance!
+        </mj-text>
+        <mj-text font-size="14px" color="#8b1a1a" font-weight="bold" font-family="Arial, sans-serif" padding-top="12px" padding-bottom="4px">
+          Reports of 1,062 Iranians gone in the deal.
+        </mj-text>
+        <mj-text font-size="12px" color="#999999" font-style="italic" font-family="Arial, sans-serif">
+          Source: Al Jazeera
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- Infographic 2 -->
+    <mj-section background-color="#f5f0e8" padding="24px 28px">
+      <mj-column>
+        <mj-text align="center">
+          <svg width="600" height="300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="300" fill="#f0f4ff"/>
+  <text x="50%" y="40" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1a1a2e" text-anchor="middle">Israel Iran War 2025 — Key Developments</text>
+  <line x1="50" y1="80" x2="550" y2="80" stroke="#e94560" stroke-width="5"/>
+  <circle cx="100" cy="80" r="8" fill="#e94560"/>
+  <text x="100" y="120" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#2d2d2d" text-anchor="middle">March 2025</text>
+  <text x="100" y="140" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#888888" text-anchor="middle">Major airstrike on nuclear facilities</text>
+  
+  <circle cx="300" cy="80" r="8" fill="#e94560"/>
+  <text x="300" y="120" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#2d2d2d" text-anchor="middle">April 2025</text>
+  <text x="300" y="140" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#888888" text-anchor="middle">Escalation with ground forces</text>
+  
+  <circle cx="500" cy="80" r="8" fill="#e94560"/>
+  <text x="500" y="120" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#2d2d2d" text-anchor="middle">May 2025</text>
+  <text x="500" y="140" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#888888" text-anchor="middle">Ceasefire agreement reached</text>
+</svg>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- Story Section 3 -->
+    <mj-section background-color="#fdfaf5" padding="28px 28px">
+      <mj-column>
+        <mj-text font-size="22px" font-weight="bold" color="#1c1c1c" line-height="1.3" font-family="Georgia, serif" padding-bottom="12px">
+          Missiles, Then a Ceasefire – What Else?
+        </mj-text>
+        <mj-text font-size="16px" line-height="1.8" color="#2d2d2d" font-family="Georgia, serif">
+          Taken straight from the playbook of dramatic parenting, the war ended with a U.S.-brokered ceasefire. Nothing calms a ruckus like a break for lunch, right? And just like that, in a rare moment of cooperation, everyone went back to napping, probably dreaming about hummus and avoiding their pesky neighbors. At least the kids got to stay home from school. Baruch Hashem for silver linings amid the sirens!
+        </mj-text>
+        <mj-text font-size="14px" color="#8b1a1a" font-weight="bold" font-family="Arial, sans-serif" padding-top="12px" padding-bottom="4px">
+          Casualties included 29 Israelis and 1,062 Iranians.
+        </mj-text>
+        <mj-text font-size="12px" color="#999999" font-style="italic" font-family="Arial, sans-serif">
+          Source: Commons Library
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- Big Number -->
+    <mj-section background-color="#1c1c1c" padding="36px 28px">
+      <mj-column>
+        <mj-text align="center" font-size="11px" color="#c9a84c" font-weight="bold" letter-spacing="3px" font-family="Arial, sans-serif" padding-bottom="10px">
+          BY THE NUMBERS
+        </mj-text>
+        <mj-text align="center" font-size="60px" font-weight="bold" color="#f5f0e8" line-height="1.0" font-family="Georgia, serif" padding-bottom="12px">
+          12 days
+        </mj-text>
+        <mj-text align="center" font-size="16px" color="#c8c0b4" line-height="1.6" font-family="Georgia, serif">
+          Just enough time for Israel to teach Iran that negotiating over bagels is easier than throwing missiles. Who knew diplomacy could be so costly?
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- Infographic 3 -->
+    <mj-section background-color="#fdfaf5" padding="28px 28px">
+      <mj-column>
+        <mj-text align="center">
+          <svg width="600" height="300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="300" fill="#f0f4ff"/>
+  <text x="30" y="40" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1a1a2e">Israel Iran War 2025 - By the Numbers</text>
+  <text x="30" y="80" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#2d2d2d">US Cost of War on Iran</text>
+  
+  <text x="30" y="120" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#2d2d2d">Day 1</text>
+  <rect x="150" y="100" width="200" height="20" fill="#e94560"/>
+  <text x="360" y="115" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#2d2d2d">$3 Billion</text>
+
+  <text x="30" y="160" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#2d2d2d">Day 2</text>
+  <rect x="150" y="140" width="250" height="20" fill="#e94560"/>
+  <text x="410" y="155" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#2d2d2d">$7 Billion</text>
+
+  <line x1="150" y1="90" x2="580" y2="90" stroke="#888888" stroke-width="0.5" stroke-dasharray="5,5"/>
+  <line x1="150" y1="130" x2="580" y2="130" stroke="#888888" stroke-width="0.5" stroke-dasharray="5,5"/>
+</svg>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- Key Takeaways -->
+    <mj-section background-color="#f5f0e8" padding="28px 28px">
+      <mj-column>
+        <mj-text font-size="10px" font-weight="bold" color="#8b1a1a" letter-spacing="3px" font-family="Arial, sans-serif" padding-bottom="14px">
+          KEY TAKEAWAYS
+        </mj-text>
+        <mj-text font-size="15px" color="#2d2d2d" line-height="1.7" font-family="Georgia, serif" padding-bottom="10px">
+          <strong>1.</strong> In warfare, as in parenting, the real battle is avoiding snack time chaos.
+        </mj-text>
+        <mj-text font-size="15px" color="#2d2d2d" line-height="1.7" font-family="Georgia, serif" padding-bottom="10px">
+          <strong>2.</strong> Every siren is simply an alarm for when the laughter runs out – unless there’s kugel involved.
+        </mj-text>
+        <mj-text font-size="15px" color="#2d2d2d" line-height="1.7" font-family="Georgia, serif">
+          <strong>3.</strong> At the end of the day, war might be absurd, but making it home for dinner is truly a heroic feat.
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- Closing Sign-off -->
+    <mj-section background-color="#fdfaf5" padding="24px 28px 28px 28px">
+      <mj-column>
+        <mj-divider border-color="#c9a84c" border-width="1px" padding-bottom="20px" />
+        <mj-text font-size="16px" color="#5a3a1a" font-style="italic" line-height="1.6" font-family="Georgia, serif" align="center">
+          Stay safe and remember: it’s only chaos if there’s no kugel in the oven!
+        </mj-text>
+        <mj-text align="center" font-size="14px" color="#8b1a1a" font-weight="bold" font-family="Georgia, serif" padding-top="10px">
+          — The Yapchik Post
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- Footer -->
+    <mj-section background-color="#1c1c1c" padding="24px 28px">
+      <mj-column>
+        <mj-text align="center" font-size="12px" color="#888888" font-family="Arial, sans-serif" padding-bottom="10px">
+          You're receiving this because you subscribed at https://yourdomain.com
+        </mj-text>
+        <mj-text align="center" font-size="12px" color="#666666" font-family="Arial, sans-serif" padding-bottom="10px">
+          <a href="https://yourdomain.com/unsubscribe" style="color: #c9a84c; text-decoration: underline;">Unsubscribe</a>
+          &nbsp;·&nbsp;
+          <a href="https://yourdomain.com/newsletters/israel-iran-war-2025" style="color: #888888; text-decoration: none;">View in browser</a>
+        </mj-text>
+        <mj-text align="center" font-size="11px" color="#555555" font-family="Arial, sans-serif">
+          123 Main Street, Your City, ST 00000
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- Subject Lines (preview only — remove before sending) -->
+    <mj-section background-color="#fffbe6" padding="18px 28px">
+      <mj-column>
+        <mj-text font-size="12px" font-weight="bold" color="#8b6914" font-family="Arial, sans-serif" padding-bottom="8px">
+          ✏️ SUBJECT LINE OPTIONS (remove before sending)
+        </mj-text>
+        <mj-text font-size="13px" color="#555555" font-family="Arial, sans-serif">
+          <strong>1:</strong> When Bombs Drop, Who's Making Dinner?<br/>
+          <strong>2:</strong> Rockets and Kugels – A Perfect Mix!<br/>
+          <strong>3:</strong> Ever Wonder What War Tastes Like? Just Ask Israel!
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+  </mj-body>
+</mjml>

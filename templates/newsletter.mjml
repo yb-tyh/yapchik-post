@@ -1,0 +1,240 @@
+<mjml>
+  <mj-head>
+    <mj-title>{{NEWSLETTER_TITLE}}</mj-title>
+    <mj-preview>{{PREVIEW_TEXT}}</mj-preview>
+    <mj-attributes>
+      <mj-all font-family="Georgia, 'Times New Roman', serif" />
+      <mj-text font-size="16px" line-height="1.75" color="#2d2d2d" />
+      <mj-section padding="0" />
+    </mj-attributes>
+  </mj-head>
+
+  <mj-body background-color="#f0ece4">
+
+    <!-- View in Browser -->
+    <mj-section background-color="#f0ece4" padding="10px 0 0 0">
+      <mj-column>
+        <mj-text align="center" font-size="12px" color="#999999" font-family="Arial, sans-serif">
+          Having trouble viewing this? <a href="{{WEB_VERSION_URL}}" style="color: #8b1a1a;">View in browser</a>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- Masthead -->
+    <mj-section background-color="#1c1c1c" padding="0">
+      <mj-column>
+        <mj-divider border-color="#c9a84c" border-width="2px" padding="32px 28px 0 28px" />
+        <mj-text align="center" font-size="52px" font-weight="bold" color="#f5f0e8" line-height="1.0" font-family="Georgia, serif" padding="16px 28px 4px 28px">
+          The Yapchik Post
+        </mj-text>
+        <mj-divider border-color="#c9a84c" border-width="1px" padding="0 28px 12px 28px" />
+        <mj-text align="center" font-size="13px" color="#c9a84c" font-family="Arial, sans-serif" padding="0 28px 8px 28px" letter-spacing="1px">
+          {{ISSUE_TAGLINE}}
+        </mj-text>
+        <mj-text align="center" font-size="12px" color="#666666" font-family="Arial, sans-serif" padding="0 28px 28px 28px">
+          {{ISSUE_DATE}} &nbsp;·&nbsp; {{READ_TIME}} min read
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- Stam Some Headlines -->
+    <mj-section background-color="#2d1a1a" padding="24px 28px">
+      <mj-column>
+        <mj-text font-size="10px" font-weight="bold" color="#c9a84c" letter-spacing="3px" font-family="Arial, sans-serif" padding-bottom="14px">
+          STAM SOME HEADLINES
+        </mj-text>
+        <mj-text font-size="14px" color="#e8e0d4" line-height="1.8" font-family="Georgia, serif" padding-bottom="8px">
+          ▸ &nbsp; {{STAM_HEADLINE_1}}
+        </mj-text>
+        <mj-text font-size="14px" color="#e8e0d4" line-height="1.8" font-family="Georgia, serif" padding-bottom="8px">
+          ▸ &nbsp; {{STAM_HEADLINE_2}}
+        </mj-text>
+        <mj-text font-size="14px" color="#e8e0d4" line-height="1.8" font-family="Georgia, serif">
+          ▸ &nbsp; {{STAM_HEADLINE_3}}
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- Intro -->
+    <mj-section background-color="#fdfaf5" padding="28px 28px 20px 28px">
+      <mj-column>
+        <mj-text font-size="17px" line-height="1.85" color="#1c1c1c" font-family="Georgia, serif">
+          {{INTRO_PARAGRAPH}}
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- Divider -->
+    <mj-section background-color="#fdfaf5" padding="4px 28px 0 28px">
+      <mj-column>
+        <mj-divider border-color="#c9a84c" border-width="1px" />
+      </mj-column>
+    </mj-section>
+
+    <!-- Infographic 1 -->
+    <mj-section background-color="#fdfaf5" padding="20px 0">
+      <mj-column padding="0">
+        <mj-text align="center" padding="0">
+          {{INFOGRAPHIC_1_SVG}}
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- Story Section 1 -->
+    <mj-section background-color="#fdfaf5" padding="4px 28px 28px 28px">
+      <mj-column>
+        <mj-text font-size="22px" font-weight="bold" color="#1c1c1c" line-height="1.3" font-family="Georgia, serif" padding-bottom="12px">
+          {{SECTION_1_HEADLINE}}
+        </mj-text>
+        <mj-text font-size="16px" line-height="1.8" color="#2d2d2d" font-family="Georgia, serif">
+          {{SECTION_1_BODY}}
+        </mj-text>
+        <mj-text font-size="14px" color="#8b1a1a" font-weight="bold" font-family="Arial, sans-serif" padding-top="12px" padding-bottom="4px">
+          {{SECTION_1_STAT}}
+        </mj-text>
+        <mj-text font-size="12px" color="#999999" font-style="italic" font-family="Arial, sans-serif">
+          Source: {{SECTION_1_SOURCE}}
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- Section Break -->
+    <mj-section background-color="#f0ece4" padding="4px 28px">
+      <mj-column>
+        <mj-divider border-color="#c9a84c" border-width="1px" />
+      </mj-column>
+    </mj-section>
+
+    <!-- Story Section 2 -->
+    <mj-section background-color="#fdfaf5" padding="28px 28px">
+      <mj-column>
+        <mj-text font-size="22px" font-weight="bold" color="#1c1c1c" line-height="1.3" font-family="Georgia, serif" padding-bottom="12px">
+          {{SECTION_2_HEADLINE}}
+        </mj-text>
+        <mj-text font-size="16px" line-height="1.8" color="#2d2d2d" font-family="Georgia, serif">
+          {{SECTION_2_BODY}}
+        </mj-text>
+        <mj-text font-size="14px" color="#8b1a1a" font-weight="bold" font-family="Arial, sans-serif" padding-top="12px" padding-bottom="4px">
+          {{SECTION_2_STAT}}
+        </mj-text>
+        <mj-text font-size="12px" color="#999999" font-style="italic" font-family="Arial, sans-serif">
+          Source: {{SECTION_2_SOURCE}}
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- Infographic 2 -->
+    <mj-section background-color="#f5f0e8" padding="20px 0">
+      <mj-column padding="0">
+        <mj-text align="center" padding="0">
+          {{INFOGRAPHIC_2_SVG}}
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- Story Section 3 -->
+    <mj-section background-color="#fdfaf5" padding="28px 28px">
+      <mj-column>
+        <mj-text font-size="22px" font-weight="bold" color="#1c1c1c" line-height="1.3" font-family="Georgia, serif" padding-bottom="12px">
+          {{SECTION_3_HEADLINE}}
+        </mj-text>
+        <mj-text font-size="16px" line-height="1.8" color="#2d2d2d" font-family="Georgia, serif">
+          {{SECTION_3_BODY}}
+        </mj-text>
+        <mj-text font-size="14px" color="#8b1a1a" font-weight="bold" font-family="Arial, sans-serif" padding-top="12px" padding-bottom="4px">
+          {{SECTION_3_STAT}}
+        </mj-text>
+        <mj-text font-size="12px" color="#999999" font-style="italic" font-family="Arial, sans-serif">
+          Source: {{SECTION_3_SOURCE}}
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- Big Number -->
+    <mj-section background-color="#1c1c1c" padding="36px 28px">
+      <mj-column>
+        <mj-text align="center" font-size="11px" color="#c9a84c" font-weight="bold" letter-spacing="3px" font-family="Arial, sans-serif" padding-bottom="10px">
+          BY THE NUMBERS
+        </mj-text>
+        <mj-text align="center" font-size="60px" font-weight="bold" color="#f5f0e8" line-height="1.0" font-family="Georgia, serif" padding-bottom="12px">
+          {{BIG_NUMBER}}
+        </mj-text>
+        <mj-text align="center" font-size="16px" color="#c8c0b4" line-height="1.6" font-family="Georgia, serif">
+          {{BIG_NUMBER_CONTEXT}}
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- Infographic 3 -->
+    <mj-section background-color="#fdfaf5" padding="20px 0">
+      <mj-column padding="0">
+        <mj-text align="center" padding="0">
+          {{INFOGRAPHIC_3_SVG}}
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- Key Takeaways -->
+    <mj-section background-color="#f5f0e8" padding="28px 28px">
+      <mj-column>
+        <mj-text font-size="10px" font-weight="bold" color="#8b1a1a" letter-spacing="3px" font-family="Arial, sans-serif" padding-bottom="14px">
+          KEY TAKEAWAYS
+        </mj-text>
+        <mj-text font-size="15px" color="#2d2d2d" line-height="1.7" font-family="Georgia, serif" padding-bottom="10px">
+          <strong>1.</strong> {{TAKEAWAY_1}}
+        </mj-text>
+        <mj-text font-size="15px" color="#2d2d2d" line-height="1.7" font-family="Georgia, serif" padding-bottom="10px">
+          <strong>2.</strong> {{TAKEAWAY_2}}
+        </mj-text>
+        <mj-text font-size="15px" color="#2d2d2d" line-height="1.7" font-family="Georgia, serif">
+          <strong>3.</strong> {{TAKEAWAY_3}}
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- Closing Sign-off -->
+    <mj-section background-color="#fdfaf5" padding="24px 28px 28px 28px">
+      <mj-column>
+        <mj-divider border-color="#c9a84c" border-width="1px" padding-bottom="20px" />
+        <mj-text font-size="16px" color="#5a3a1a" font-style="italic" line-height="1.6" font-family="Georgia, serif" align="center">
+          {{CLOSING_SIGNOFF}}
+        </mj-text>
+        <mj-text align="center" font-size="14px" color="#8b1a1a" font-weight="bold" font-family="Georgia, serif" padding-top="10px">
+          — The Yapchik Post
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- Footer -->
+    <mj-section background-color="#1c1c1c" padding="24px 28px">
+      <mj-column>
+        <mj-text align="center" font-size="12px" color="#888888" font-family="Arial, sans-serif" padding-bottom="10px">
+          You're receiving this because you subscribed at {{WEBSITE_URL}}
+        </mj-text>
+        <mj-text align="center" font-size="12px" color="#666666" font-family="Arial, sans-serif" padding-bottom="10px">
+          <a href="{{UNSUBSCRIBE_URL}}" style="color: #c9a84c; text-decoration: underline;">Unsubscribe</a>
+          &nbsp;·&nbsp;
+          <a href="{{WEB_VERSION_URL}}" style="color: #888888; text-decoration: none;">View in browser</a>
+        </mj-text>
+        <mj-text align="center" font-size="11px" color="#555555" font-family="Arial, sans-serif">
+          {{MAILING_ADDRESS}}
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- Subject Lines (preview only — remove before sending) -->
+    <mj-section background-color="#fffbe6" padding="18px 28px">
+      <mj-column>
+        <mj-text font-size="12px" font-weight="bold" color="#8b6914" font-family="Arial, sans-serif" padding-bottom="8px">
+          ✏️ SUBJECT LINE OPTIONS (remove before sending)
+        </mj-text>
+        <mj-text font-size="13px" color="#555555" font-family="Arial, sans-serif">
+          <strong>1:</strong> {{SUBJECT_1}}<br/>
+          <strong>2:</strong> {{SUBJECT_2}}<br/>
+          <strong>3:</strong> {{SUBJECT_3}}
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+  </mj-body>
+</mjml>
